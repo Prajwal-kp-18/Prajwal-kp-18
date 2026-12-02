@@ -75,7 +75,7 @@
       style="display:inline-block; margin:0;"
     />
     <img
-      src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=prajwal-kp-18&theme=2077"
+      src="[https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=prajwal-kp-18&theme=2077](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=prajwal-kp-18&theme=2077&exclude=Python,JavaScript)"
       height="165"
       style="display:inline-block; margin:0;"
     />
