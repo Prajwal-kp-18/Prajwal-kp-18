@@ -13,6 +13,9 @@
   Looking to work on <b>low-level projects</b>, <b>LLVM</b>, and <b>systems tooling</b>
 </p>
 
+<h2 align="left">Experience</h2>
+Compiler Engineer Intern at BlackFig
+
 <h2 align="left">Open Source Contributions</h2>
 <p align="left">
   <b>LLVM</b>: SPIR-V backend, X86, SelectionDAG, Clang, and libc<br>
