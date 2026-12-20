@@ -9,7 +9,6 @@
 <p align="left">
   Writing code since 2023, now deep into systems-level work<br>
   Working with <b>Rust</b>, <b>C/C++</b>, and <b>compiler internals</b><br>
-  Building things that need to be fast and memory-safe<br>
   Looking to work on <b>low-level projects</b>, <b>LLVM</b>, and <b>systems tooling</b>
 </p>
 
