@@ -1,8 +1,7 @@
 <h1 align="left">Hello 👋</h1>
 <h4 align="left">
-  Hi, I'm <b>Prajwal</b>, a software engineer from Bengaluru specializing in systems programming and infrastructure. 
-  I started my journey building web applications, then transitioned into infrastructure automation with DevOps. 
-  Now, I'm focused on <b>systems programming</b>, <b>compilers</b>, and the <b>Rust ecosystem</b>.  
+  Hi, I'm <b>Prajwal</b>, a software engineer from Bengaluru specializing in systems programming and compilers. 
+  I'm focused on <b>systems programming</b>, <b>compilers</b>, and the <b>Rust ecosystem</b>.  
   I work where software meets hardware, crafting safe, fast, and efficient code.
 </h4>
 
@@ -11,8 +10,7 @@
   Writing code since 2023, now deep into systems-level work<br>
   Working with <b>Rust</b>, <b>C/C++</b>, and <b>compiler internals</b><br>
   Building things that need to be fast and memory-safe<br>
-  Looking to work on <b>low-level projects</b>, <b>LLVM</b>, and <b>systems tooling</b><br>
-  Background in <b>TypeScript</b>, <b>Go</b>, <b>DevOps</b>, and full-stack development
+  Looking to work on <b>low-level projects</b>, <b>LLVM</b>, and <b>systems tooling</b>
 </p>
 
 <h2 align="left">Technical Stack</h2>
@@ -41,8 +39,7 @@
   <ul style="list-style: none; padding: 0; margin: 0; font-size: 16px; line-height: 1.6;">
     <li style="margin-bottom: 8px;"><b>Systems Programming:</b> Kernel development, operating systems, device drivers, and performance optimization</li>
     <li style="margin-bottom: 8px;"><b>Compiler Construction:</b> Language design, parsing, LLVM optimization passes, and code generation</li>
-    <li style="margin-bottom: 8px;"><b>DevOps & Infrastructure:</b> Automating infrastructure with Docker, Kubernetes, and CI/CD pipelines</li>
-    <li style="margin-bottom: 8px;"><b>Rust & Go:</b> Zero-cost abstractions, memory safety, and fearless concurrency</li>
+    <li style="margin-bottom: 8px;"><b>Rust:</b> Zero-cost abstractions, memory safety, and fearless concurrency</li>
   </ul>
 </div>
 
@@ -75,12 +72,9 @@
       style="display:inline-block; margin:0;"
     />
     <img
-      src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=prajwal-kp-18&theme=2077&exclude=Python,JavaScript"
+      src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=prajwal-kp-18&theme=2077&exclude=Python,JavaScript,TypeScript,Go"
       height="165"
       style="display:inline-block; margin:0;"
     />
   </div>
 </div>
-
-
-
