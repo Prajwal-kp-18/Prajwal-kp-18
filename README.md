@@ -13,6 +13,13 @@
   Looking to work on <b>low-level projects</b>, <b>LLVM</b>, and <b>systems tooling</b>
 </p>
 
+<h2 align="left">Open Source Contributions</h2>
+<p align="left">
+  <b>LLVM</b>: SPIR-V backend, X86, SelectionDAG, Clang, and libc<br>
+  <b>AFL++</b>: fuzzer fixes and afl-showmap improvements<br>
+  <a href="https://gist.github.com/Prajwal-kp-18/dd3d9d75e56d82e8b4603812d7a4b61a">Full list of my pull requests and issues →</a>
+</p>
+
 <h2 align="left">Technical Stack</h2>
 <div align="center">
   <img src="https://deviconapi.vercel.app/rust?color=f74c00" height="45" alt="Rust" />
